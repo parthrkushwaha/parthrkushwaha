@@ -21,6 +21,7 @@ I'm an IT postgraduate student passionate about building practical software solu
 
 ### 🚀 Projects
 
+- CampusConnect – Smart Campus Complaint & Facility Management System (React, Flask, PostgreSQL)
 - **CampusConnect** – Smart Campus Complaint & Facility Management System
 - **AI Image Detection** – Real vs Fake Image Detection
 - **Art-Station** – React-based E-commerce Application
