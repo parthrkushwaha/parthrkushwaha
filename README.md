@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Parth Kushwaha 👋
 
-<!--
-**parthrkushwaha/parthrkushwaha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MSc IT Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm an IT postgraduate student passionate about building practical software solutions and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 MSc IT Student at Pillai College of Arts, Commerce & Science
+- 💻 Interested in Full-Stack Development, Automation and Artificial Intelligence
+- 🌱 Currently improving my software development skills
+- 📍 Navi Mumbai, India
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, JavaScript, SQL
+- **Frontend:** HTML, CSS, React.js, Bootstrap
+- **Backend:** Python, Flask
+- **Databases:** PostgreSQL, SQLite
+- **Tools:** Git, GitHub, UiPath
+- **Cloud & Deployment:** AWS, Netlify, Render
+- **AI & Data Science:** TensorFlow, Pandas, NumPy
+
+### 🚀 Projects
+
+- **CampusConnect** – Smart Campus Complaint & Facility Management System
+- **AI Image Detection** – Real vs Fake Image Detection
+- **Art-Station** – React-based E-commerce Application
+- **Automation Projects** – College Notice Distribution and Assignment Submission Tracker
+
+### 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/parthkushwaha)
+- [GitHub](https://github.com/parthrkushwaha)
+
+Thanks for visiting my profile! 😊
